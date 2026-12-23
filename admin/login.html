@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin Login | Be Linguaphile Academy</title>
+<link rel="icon" href="../assets/images/favicon.png">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="login">
+<main class="card">
+  <img src="../assets/images/logo.png" alt="Be Linguaphile Academy">
+  <h1>Admin Login</h1>
+  <form id="login">
+    <label>Email<input type="email" name="email" autocomplete="username" required></label>
+    <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+    <button class="btn" type="submit">Log In</button>
+  </form>
+  <button type="button" class="link" id="forgot">Forgot password?</button>
+  <p class="msg" id="msg" role="alert"></p>
+</main>
+<script src="../assets/js/firebase-config.js"></script>
+<script src="login.js"></script>
+</body>
+</html>

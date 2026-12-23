@@ -1,0 +1,256 @@
+/* Be Linguaphile Academy: brand layer (logo red #ED1C24 / yellow #FCC707).
+   Loaded after each page's inline styles. */
+
+/* ---------- header: white, so the logo reads clearly ---------- */
+header{background:#fff;border-bottom:3px solid var(--gold);box-shadow:0 2px 16px #4a0c1020}
+header.scrolled{box-shadow:0 8px 26px #4a0c1033}
+nav{color:var(--ink);padding:10px 0}
+header .logo-img{background:none;border-radius:0;padding:0}
+header .logo-img img{height:68px}
+.logo-img img{width:auto}
+footer .logo-img{padding:8px 16px;border-radius:14px}
+footer .logo-img img{height:56px}
+@media(max-width:600px){header .logo-img img{height:46px}}
+@media(min-width:821px) and (max-width:1000px){nav .logo-img img{height:50px}}
+#menu i:not(.car){color:var(--navy2)}
+#menu>a::after,.dd-t::after{background:var(--navy2)}
+#tog{color:var(--navy)}
+nav>.btn{background:var(--navy2);color:#fff;border-color:var(--navy2)}
+nav>.btn:hover{box-shadow:0 10px 24px #c8141b55}
+@media(max-width:820px){
+  #menu.open{background:#fff;color:var(--ink);border-top:1px solid #4a0c1018;box-shadow:0 14px 36px #4a0c1030}
+  .dd-m{color:var(--ink)}
+  .dd-m a:hover{background:var(--sky)}
+}
+
+/* ---------- text accents: red instead of yellow where text sits on light bg ---------- */
+.kick{color:var(--navy2)}
+.trainer p{color:var(--navy2)}
+summary::after{color:var(--navy2)}
+.arrow{color:var(--navy2)}
+.btn.line{color:#fff}
+a.tile h3{color:var(--navy)}
+
+/* stats bar: long label */
+.stat b.mode{font-size:1.15rem;line-height:1.2}
+
+/* ---------- Online / Offline chips ---------- */
+.modes{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.modes span{display:inline-flex;align-items:center;gap:8px;background:#ffffff1f;border:1px solid #ffffff66;border-radius:50px;padding:7px 16px;font:600 .85rem Inter,sans-serif;color:#fff}
+.modes i{color:var(--gold)}
+.modes.dark span{background:var(--sky);border-color:#fcc70788;color:var(--navy)}
+.modes.dark i{color:var(--navy2)}
+.hero.page .modes{margin:20px 0 0;justify-content:center}
+
+/* ---------- workshops ---------- */
+.ws-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px;margin-top:34px}
+.ws-cta .modes{margin:0}
+
+/* ---------- testimonials + google reviews ---------- */
+.greview{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:#fff;border-radius:var(--r);padding:22px 28px;margin-bottom:24px;box-shadow:0 6px 26px #4a0c1014;border-left:6px solid var(--gold)}
+.g-badge{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;color:#fff;background:var(--navy2);flex-shrink:0}
+.g-txt{flex:1 1 280px}
+.g-txt h3{color:var(--navy);margin-bottom:2px}
+.g-txt p{opacity:.8;font-size:.98rem}
+#google-reviews-widget:empty{display:none}
+#google-reviews-widget{margin-bottom:24px}
+.tcard{position:relative;margin:0;height:100%}
+.tcard>i{font-size:1.6rem;color:var(--gold);margin-bottom:12px}
+.tcard blockquote{font:600 1.05rem/1.55 "Playfair Display",Georgia,serif;color:var(--navy);margin-bottom:18px;opacity:.9}
+.tcard figcaption{margin-top:auto;display:flex;flex-direction:column;gap:2px}
+.tcard figcaption span{font-size:.82rem;opacity:.7}
+
+/* ---------- course levels ---------- */
+.lvl{text-align:left}
+.lv-code{display:inline-grid;place-items:center;min-width:64px;height:64px;padding:0 14px;border-radius:18px;margin-bottom:14px;font:700 1.6rem/1 "Playfair Display",Georgia,serif;color:var(--navy);background:linear-gradient(135deg,var(--gold2),var(--gold));box-shadow:0 8px 20px #fcc70755;align-self:flex-start}
+.lvl:nth-child(even) .lv-code{background:linear-gradient(135deg,#ff5a5f,var(--navy2));color:#fff;box-shadow:0 8px 20px #c8141b40}
+
+/* ---------- academic page ---------- */
+.boards{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.boards span{padding:8px 20px;border-radius:50px;font-weight:700;letter-spacing:.06em;font-size:.9rem;background:var(--sky);color:var(--navy);border:2px solid var(--gold)}
+
+/* ---------- contrast fixes: yellow text on light backgrounds becomes red ---------- */
+#menu>a[aria-current]{color:var(--navy2);font-weight:600}
+.ticks i,.list li::before,.info i,.age i{color:var(--navy2)}
+.facts i{color:var(--gold)}
+/* mobile menu: visible toggle even if icon font is slow */
+#tog{min-width:44px;min-height:44px}
+
+/* ---------- certificates ---------- */
+.certs{display:grid;gap:22px;justify-content:center;grid-template-columns:repeat(auto-fit,minmax(220px,260px))}
+.certs.n4{grid-template-columns:repeat(4,1fr)}
+.certs.n1{grid-template-columns:minmax(220px,320px)}
+@media(max-width:900px){.certs.n4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.certs.n4{grid-template-columns:1fr 1fr;gap:14px}}
+.cert{margin:0;align-self:center;background:#fff;border-radius:var(--r);padding:12px;box-shadow:0 6px 26px #4a0c1014;display:flex;flex-direction:column;gap:10px;border-top:4px solid var(--gold)}
+.cert-btn{border:0;padding:0;background:var(--sky);border-radius:12px;overflow:hidden;cursor:zoom-in;display:block}
+.cert-btn img{width:100%;height:auto;display:block;transition:transform .4s var(--ease)}
+.cert-btn:hover img{transform:scale(1.04)}
+.cert figcaption{font-size:.82rem;line-height:1.35;opacity:.85;text-align:center}
+#certbox{border:0;padding:12px;border-radius:16px;background:#fff;max-width:min(92vw,900px);max-height:92vh;margin:auto}
+#certbox::backdrop{background:#2b0709cc}
+#certbox img{display:block;max-width:100%;max-height:84vh;margin:auto}
+.certx{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;border-radius:50%;background:var(--navy);color:#fff;font-size:1.5rem;cursor:pointer}
+
+/* ---------- trainers (photo cards) ---------- */
+.trainers{grid-template-columns:repeat(2,minmax(0,340px));justify-content:center}
+.trainers.t1{grid-template-columns:minmax(0,340px)}
+.trainer .ph{height:auto;aspect-ratio:4/5}
+.trainer .ph img{width:100%;height:100%;max-height:none;object-fit:cover;object-position:center 8%}
+.trainer h3{font-size:1.12rem}
+@media(max-width:700px){.trainers,.trainers.t2{grid-template-columns:minmax(0,340px)}}
+/* testimonial extras */
+.tgrid.t2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:820px){.tgrid.t2{grid-template-columns:1fr}}
+.tchip{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;margin:-2px 0 12px;padding:5px 13px;border-radius:50px;background:var(--sky);border:1.5px solid var(--gold);color:var(--navy);font:700 .78rem Inter,sans-serif}
+.tchip i{color:var(--navy2)}
+.tcard figcaption b{color:var(--navy)}
+#testimonials{margin-top:8px}
+
+/* ---------- founder block ---------- */
+.about.founder{grid-template-columns:minmax(0,380px) 1fr;justify-content:center;gap:34px}
+.about.founder .ph{aspect-ratio:4/5;min-height:0;max-height:none}
+.about.founder .ph img{object-position:center 8%}
+.about.founder .tile:first-child{order:0}
+.about.founder h2{margin-bottom:8px}
+@media(max-width:820px){.about.founder{grid-template-columns:1fr}.about.founder .ph{max-width:340px;margin-inline:auto;width:100%}}
+.about.founder .ph{height:auto;width:100%;overflow:hidden}
+.about.founder .ph img{width:100%;height:100%;max-height:none;object-fit:cover}
+
+/* ---------- video testimonials ---------- */
+.vgrid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(240px,300px));justify-content:center;margin:0 0 34px}
+.vcard{margin:0;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 26px #4a0c1014;border-top:4px solid var(--gold);display:flex;flex-direction:column}
+.vcard video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#2b0709}
+.vcard figcaption{padding:14px 18px;display:flex;flex-direction:column;gap:2px}
+.vcard figcaption b{color:var(--navy)}
+.vcard figcaption span{font-size:.82rem;opacity:.7}
+.vhead{text-align:center;margin:0 0 18px;color:var(--navy);font:700 1.2rem "Playfair Display",Georgia,serif}
+
+/* ---------- graduation gallery ---------- */
+.grad{display:grid;gap:18px;grid-template-columns:repeat(5,1fr)}
+.grad .cert-btn{aspect-ratio:3/4;border-radius:var(--r);box-shadow:0 6px 26px #4a0c1014}
+.grad .cert-btn img{height:100%;object-fit:cover}
+@media(max-width:1000px){.grad{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.grad{grid-template-columns:repeat(2,1fr);gap:12px}}
+
+/* ---------- academic syllabus + schedule ---------- */
+.syl{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));counter-reset:syl}
+.syl li{list-style:none;background:#fff;border-radius:16px;padding:16px 18px 16px 58px;position:relative;box-shadow:0 4px 18px #4a0c1012;counter-increment:syl}
+.syl li::before{content:counter(syl);position:absolute;left:16px;top:16px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 .85rem Inter,sans-serif;color:var(--navy);background:linear-gradient(135deg,var(--gold2),var(--gold))}
+.syl h3{font-size:1rem;color:var(--navy);margin-bottom:2px}
+.syl p{font-size:.9rem;opacity:.8}
+.sched{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.sched .tile h3{color:var(--navy);margin-bottom:6px}
+.sched .tile p+p{margin-top:6px}
+.sched b{color:var(--navy2)}
+@media(max-width:900px){.sched{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.sched{grid-template-columns:1fr}}
+.note{max-width:820px;margin:18px auto 0;text-align:center;font-size:.9rem;opacity:.75}
+
+/* ---------- student achievement ---------- */
+.achv{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:0 0 26px}
+.achv span{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:50px;background:#fff;border:2px solid var(--gold);color:var(--navy);font:700 .9rem Inter,sans-serif;box-shadow:0 4px 16px #4a0c1012}
+.achv i{color:var(--navy2)}
+.certs.n3{grid-template-columns:repeat(3,minmax(0,300px))}
+@media(max-width:820px){.certs.n3{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.certs.n3{grid-template-columns:1fr}}
+.certs.n3 .cert{align-self:start}
+
+/* ---------- boards + grades ---------- */
+.bgrid{display:grid;gap:18px;grid-template-columns:repeat(4,1fr)}
+.bcard{text-align:center;align-items:center;border-top:4px solid var(--gold)}
+.bname{font:700 1.7rem/1 "Playfair Display",Georgia,serif;color:var(--navy2);margin-bottom:8px}
+.bcard p{font-size:.9rem;opacity:.8;margin-bottom:14px}
+.bgr{margin-top:auto;display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:50px;background:var(--sky);border:1.5px solid var(--gold);color:var(--navy);font:700 .8rem Inter,sans-serif}
+.bgr i{color:var(--navy2)}
+.grades{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin-top:22px}
+.grades b{color:var(--navy);margin-right:4px}
+.grades span{padding:6px 14px;border-radius:50px;background:#fff;border:1.5px solid #fcc70799;font:600 .82rem Inter,sans-serif;color:var(--navy)}
+@media(max-width:900px){.bgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.bgrid{grid-template-columns:1fr}}
+
+/* ---------- video beside text ---------- */
+.vfeat{display:grid;grid-template-columns:minmax(0,300px) minmax(0,520px);gap:44px;align-items:center;justify-content:center}
+.vfeat .vcard{width:100%}
+.vtext h2{margin-bottom:0}
+.vtext .rule{margin-bottom:16px}
+.vtext>p{opacity:.85}
+.vtext .list{margin-top:14px}
+@media(max-width:760px){.vfeat{grid-template-columns:minmax(0,300px);gap:24px}.vtext{text-align:center}.vtext .rule{margin-inline:auto}.vtext .list{text-align:left;display:inline-block}}
+
+/* ---------- A1–B2 syllabus accordion ---------- */
+.lvls{max-width:960px}
+.lvls summary span{margin-right:auto;display:flex;align-items:center;gap:12px;font-size:1.05rem;color:var(--navy)}
+.lvb{display:inline-grid;place-items:center;min-width:44px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font:700 .95rem Inter,sans-serif}
+.lvls details>p,.lvls details .lacts p{font-weight:500}
+.mtab-wrap{overflow-x:auto;margin-top:14px;border-radius:12px;border:1px solid #4a0c1018}
+.mtab,.ptab{width:100%;border-collapse:collapse;font-size:.92rem}
+.mtab th{background:var(--navy);color:#fff;text-align:left;padding:10px 14px;font-weight:600}
+.mtab td{padding:9px 14px;border-top:1px solid #4a0c1012;vertical-align:top}
+.mtab td:first-child{font-weight:600;color:var(--navy);white-space:nowrap;width:34%}
+.mtab tbody tr:nth-child(even){background:var(--ivory)}
+.lacts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.lacts>div{background:var(--sky);border-radius:12px;padding:14px 16px}
+.lacts h3{font-size:.95rem;color:var(--navy);display:flex;gap:8px;align-items:center}
+.lacts i{color:var(--navy2)}
+.lacts p{margin-top:6px!important;font-size:.92rem}
+.lout{border-left:4px solid var(--gold);padding-left:12px}
+@media(max-width:700px){.lacts{grid-template-columns:1fr}.mtab td:first-child{white-space:normal}}
+
+/* ---------- study plan ---------- */
+.plan{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.plan h3{color:var(--navy);margin-bottom:10px}
+.plan .tile p+p{margin-top:8px}
+.plan b{color:var(--navy2)}
+.ptab th{text-align:left;font-size:.78rem;opacity:.7;padding:6px 4px;font-weight:600}
+.ptab td{padding:7px 4px;border-top:1px solid #4a0c1014}
+.ptab td:last-child{text-align:right;font-weight:600;color:var(--navy)}
+.plan .small{font-size:.8rem;opacity:.7;margin-top:10px}
+@media(max-width:960px){.plan{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.plan{grid-template-columns:1fr}}
+
+/* ===== Dec 2026 updates ===== */
+/* Method: 5-step climb (teaching methodology) */
+@media(min-width:821px){.climb.climb5{grid-template-columns:repeat(5,1fr);max-width:1120px}}
+
+/* Flag discs */
+.flag{display:inline-block;width:26px;height:26px;border-radius:50%;flex:none;border:2px solid #fff;box-shadow:0 2px 8px #0003}
+.flag.fr{background:linear-gradient(90deg,#0055a4 33.3%,#fff 33.3% 66.6%,#ef4135 66.6%)}
+.flag.de{background:linear-gradient(#111 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}
+.flag.es{background:linear-gradient(#aa151b 25%,#f1bf00 25% 75%,#aa151b 75%)}
+
+/* Benefit cards (French page) */
+.ben-g{display:flex;flex-wrap:wrap;justify-content:center}
+.ben-g>.tile{flex:1 1 0;min-width:0;text-align:center;align-items:center}
+.ben-g .tile p{font-size:.92rem}
+@media(max-width:1100px){.ben-g>.tile{flex:0 0 calc((100% - 48px)/3)}}
+@media(max-width:760px){.ben-g>.tile{flex:0 0 calc((100% - 24px)/2)}}
+@media(max-width:480px){.ben-g>.tile{flex:0 0 100%}}
+
+/* Language cards with country image + flag (Academic: Languages Offered) */
+.langs{display:grid;gap:24px;grid-template-columns:repeat(3,1fr)}
+.lang-card{display:flex;flex-direction:column;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 26px #4a0c1012;color:inherit;text-decoration:none;transition:transform .35s var(--ease),box-shadow .35s}
+.lang-card:hover,.lang-card:focus-visible{transform:translateY(-8px);box-shadow:0 20px 44px #4a0c1026}
+.lang-card .lc-img{position:relative;aspect-ratio:16/10;background:var(--navy)}
+.lang-card .lc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.lang-card .lc-img .flag{position:absolute;z-index:1;left:18px;bottom:-22px;width:48px;height:48px;border-width:3px}
+.lang-card .lc-b{padding:34px 22px 22px;display:flex;flex-direction:column;flex:1}
+.lang-card h3{display:flex;align-items:baseline;gap:10px;color:var(--navy);margin-bottom:6px}
+.lang-card h3 small{font:500 .8rem Inter,sans-serif;opacity:.6;letter-spacing:.04em}
+.lang-card p{opacity:.8;font-size:.98rem;margin-bottom:18px}
+.lang-card .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:900px){.langs{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.langs{grid-template-columns:1fr}}
+
+/* Courses page: curriculum language tabs */
+.ctabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto 22px}
+.ctabs button{display:inline-flex;align-items:center;gap:10px;padding:9px 20px 9px 9px;border-radius:999px;border:1px solid #4a0c1022;background:#fff;color:var(--navy);font:600 1rem Inter,sans-serif;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s}
+.ctabs button:hover{box-shadow:0 6px 18px #4a0c101f}
+.ctabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.cpanel[hidden]{display:none}
+.cpanel .cmore{text-align:center;margin-top:14px;font-weight:600}
+.cpanel .cmore a{color:var(--navy2)}
+.lvls summary .lvn{font:500 .85rem Inter,sans-serif;opacity:.6;color:inherit}
+.lvls details>p.lhrs{margin-top:6px;font-size:.92rem;color:var(--navy)}
+.lvls details>p.lhrs i{color:var(--navy2);margin-right:4px}
+.lang-card p{margin-bottom:0}
